@@ -3,7 +3,7 @@
 |:-----|:----|:-----|
 |영어영상 한글자막 프로젝트|미드, 기술동영상등의 영어 영상의 한글자막을 만드는 프로젝트|[https://github.com/ahn-kj/caption-entoko](https://github.com/ahn-kj/caption-entoko)|
 |C 언어 다시보기 프로젝트|C언어를 다시 공부해서 정리하는 프로젝트|[https://github.com/ahn-kj/cstudy](https://github.com/ahn-kj/cstudy)|
-|유화 그리기|유화 DIY 취미생활|https://github.com/ahn-kj/oil-painting](https://github.com/ahn-kj/oil-painting)|
+|유화 그리기|유화 DIY 취미생활|[https://github.com/ahn-kj/oil-painting](https://github.com/ahn-kj/oil-painting)|
 
  
 # 컴퓨터 공학 다시보기 프로젝트
